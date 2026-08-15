@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Someone Special ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PARTICLES -->
+    <div id="particles"></div>
+
+    <!-- ================= START SCREEN ================= -->
+    <section id="startScreen" class="screen active">
+
+        <div class="start-glow"></div>
+
+        <div class="start-content">
+
+            <div class="mini-heart">♡</div>
+
+            <p class="tiny-title">A LITTLE SURPRISE</p>
+
+            <h1>
+                Something
+                <span>Special</span>
+                Awaits...
+            </h1>
+
+            <p class="start-text">
+                There's a little world I made just for you.
+                <br>
+                Are you ready to enter?
+            </p>
+
+            <button class="start-btn" onclick="startExperience()">
+                <span>ENTER SURPRISE</span>
+                <b>→</b>
+            </button>
+
+            <div class="bottom-note">
+                ✦ made with love ✦
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= WELCOME SCREEN ================= -->
+    <section id="welcomeScreen" class="screen">
+
+        <div class="welcome-content">
+
+            <div class="welcome-symbol">✦</div>
+
+            <p class="eyebrow">WELCOME TO YOUR LITTLE WORLD</p>
+
+            <h2>
+                Hey,
+                <span>Jaan... ❤️</span>
+            </h2>
+
+            <div class="typing-area">
+                <p id="welcomeText"></p>
+            </div>
+
+            <button class="continue-btn" onclick="showGifts()">
+                Continue
+                <span>↓</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GIFTS SCREEN ================= -->
+    <section id="giftsScreen" class="screen">
+
+        <div class="gifts-container">
+
+            <div class="section-top">
+
+                <p class="eyebrow">A FEW THINGS FOR YOU</p>
+
+                <h2>
+                    Choose your
+                    <span>little surprise</span>
+                </h2>
+
+                <p>
+                    Har option mein tumhare liye kuch special hai. ❤️
+                </p>
+
+            </div>
+
+
+            <div class="gift-options">
+
+                <!-- FLOWERS -->
+                <button class="gift-option flowers" onclick="openGift('flowers')">
+
+                    <div class="option-number">01</div>
+
+                    <div class="option-icon">
+                        🌹
+                    </div>
+
+                    <div class="option-info">
+                        <h3>Flowers</h3>
+                        <p>A little bouquet of feelings</p>
+                    </div>
+
+                    <span class="option-arrow">↗</span>
+
+                </button>
+
+
+                <!-- WISHES -->
+                <button class="gift-option wishes" onclick="openGift('wishes')">
+
+                    <div class="option-number">02</div>
+
+                    <div class="option-icon">
+                        💌
+                    </div>
+
+                    <div class="option-info">
+                        <h3>Wishes</h3>
+                        <p>Some words from the heart</p>
+                    </div>
+
+                    <span class="option-arrow">↗</span>
+
+                </button>
+
+
+                <!-- POETRY -->
+                <button class="gift-option poetry" onclick="openGift('poetry')">
+
+                    <div class="option-number">03</div>
+
+                    <div class="option-icon">
+                        📜
+                    </div>
+
+                    <div class="option-info">
+                        <h3>Poetry</h3>
+                        <p>Words wrapped in emotions</p>
+                    </div>
+
+                    <span class="option-arrow">↗</span>
+
+                </button>
+
+
+                <!-- SPECIAL -->
+                <button class="gift-option special" onclick="openGift('special')">
+
+                    <div class="option-number">04</div>
+
+                    <div class="option-icon">
+                        🎁
+                    </div>
+
+                    <div class="option-info">
+                        <h3>Something Special</h3>
+                        <p>Because you deserve more</p>
+                    </div>
+
+                    <span class="option-arrow">↗</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- END SURPRISE -->
+            <div class="end-surprise-area">
+
+                <div class="line"></div>
+
+                <p>
+                    And now... the final surprise awaits.
+                </p>
+
+                <button class="end-btn" onclick="finalSurprise()">
+                    <span>END SURPRISE</span>
+                    <i>✦</i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GIFT MODAL ================= -->
+    <div id="giftModal" class="gift-modal">
+
+        <div class="gift-modal-box">
+
+            <button class="modal-close" onclick="closeGift()">
+                ×
+            </button>
+
+            <div id="modalIcon" class="modal-icon">🌹</div>
+
+            <p id="modalLabel" class="eyebrow">FOR YOU</p>
+
+            <h2 id="modalTitle">
+                Flowers
+            </h2>
+
+            <div id="modalText" class="modal-text">
+            </div>
+
+            <button class="modal-btn" onclick="closeGift()">
+                Keep this moment ♡
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= FINAL SCREEN ================= -->
+    <section id="finalScreen" class="screen">
+
+        <!-- BURST PARTICLES -->
+        <div id="burst"></div>
+
+        <div class="final-glow"></div>
+
+        <div class="final-content">
+
+            <div class="final-flowers">
+                🌸 🌹 🌷 🌸
+            </div>
+
+            <p class="eyebrow">
+                SURPRISE COMPLETE ✨
+            </p>
+
+            <h2>
+                Jaan...
+                <span>kaisa laga?</span>
+            </h2>
+
+            <p class="final-message">
+                Agar tumhare chehre par ek choti si smile bhi aa gayi,
+                <br>
+                toh mera surprise successful ho gaya. ❤️
+            </p>
+
+            <div class="final-line">
+                “Some moments are small,
+                <br>
+                but the feelings behind them are endless.”
+            </div>
+
+            <button class="again-btn" onclick="restartExperience()">
+                ↻ Experience Again
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- AUDIO BUTTON -->
+    <button id="soundBtn" class="sound-btn" onclick="toggleSound()">
+        ♪
+    </button>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
